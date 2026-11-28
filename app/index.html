@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Deal<span>Hound</span> — Black Friday 2026</h1>
+    <p class="tagline">19 real deals, checked today, 28 Nov 2026 — every price read in a
+    deals source that names the store. No inflated "was" prices, no guesses.</p>
+    <ul class="stats">
+      <li><b>19</b> deals</li>
+      <li><b>4</b> stores</li>
+      <li><b>72%</b> biggest cut</li>
+      <li><b>$5,042</b> total savings</li>
+      <li>Sale ends Mon 30 Nov — Cyber Monday</li>
+    </ul>
+  </div>
+</header>
+<div class="filters" id="filters">
+  <div class="wrap">
+    <input type="search" id="search" placeholder="Search deals — try “airpods”, “TV” or “Dyson”" aria-label="Search deals">
+    <label>Store <select id="store"><option value="All">All stores</option></select></label>
+    <label>At least <select id="minoff">
+      <option value="0">any discount</option>
+      <option value="25">25% off</option>
+      <option value="40">40% off</option>
+      <option value="50">50% off</option>
+    </select></label>
+    <label>Sort <select id="sort">
+      <option value="discount">Biggest discount</option>
+      <option value="saved">Most dollars saved</option>
+      <option value="price-low">Lowest price</option>
+      <option value="price-high">Highest price</option>
+    </select></label>
+    <div class="chips" id="chips" aria-label="Filter by category"></div>
+  </div>
+</div>
+<main class="wrap">
+  <p class="count" id="count"></p>
+  <div id="app"></div>
+</main>
+<footer>
+  <div class="wrap">
+    DealHound is an independent deal finder built for make.fun's
+    black-friday-deal-finder-01 bounty. Prices were read on 28 Nov 2026 and
+    can change or sell out — check the store listing before you buy. Store
+    names and product names belong to their owners.
+  </div>
+</footer>
+</body>
+</html>
